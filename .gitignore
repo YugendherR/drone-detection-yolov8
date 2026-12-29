@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Model weights & generated outputs
+*.pt
+*.onnx
+runs/
+
+# Environment / IDE / OS
+.env
+.env.*
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
